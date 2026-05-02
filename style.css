@@ -1,0 +1,417 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+:root{
+    --clr-Blue-200: hsl(243, 100%, 93%);
+    --clr-accent: hsl(229, 7%, 55%);
+ --Blue-850: hsl(228, 56%, 26%);
+ --Blue-950: hsl(229, 57%, 11%);
+
+    --ff-body: 'Raleway', sans-serif;
+
+}
+
+
+@layer reset{
+
+    @layer {
+	*,
+	*::before,
+	*::after {
+		box-sizing: border-box;
+		background-repeat: no-repeat;
+	}
+
+	* {
+		padding: 0;
+		margin: 0;
+	}
+
+	html {
+		-webkit-text-size-adjust: none;
+		text-size-adjust: none;
+		line-height: 1.5;
+		-webkit-font-smoothing: antialiased;
+        block-size: 100%;
+	}
+
+	body {
+		min-block-size: 100%;
+	}
+
+	img,
+	iframe,
+	audio,
+	video,
+	canvas {
+		display: block;
+		max-inline-size: 100%;
+		block-size: auto;
+	}
+
+	svg {
+		max-inline-size: 100%;
+	}
+
+	svg:not([fill]) {
+		fill: currentColor;
+	}
+
+	input,
+	button,
+	textarea,
+	select {
+		font: inherit;
+	}
+
+	textarea {
+		resize: vertical;
+	}
+
+	fieldset,
+	iframe {
+		border: none;
+	}
+
+	p,
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		overflow-wrap: break-word;
+	}
+
+	p {
+		text-wrap: pretty;
+		font-variant-numeric: proportional-nums;
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		font-variant-numeric: lining-nums;
+	}
+
+	p,
+    blockquote,
+    q,
+    figcaption,
+    li {
+        hanging-punctuation: first allow-end last;
+    }
+
+	input,
+	label,
+	button,
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+        line-height: 1.1;
+    }
+
+	math,
+	time,
+	table {
+		font-variant-numeric: tabular-nums lining-nums slashed-zero;
+	}
+
+	code {
+		font-variant-numeric: slashed-zero;
+	}
+
+	table {
+		border-collapse: collapse;
+	}
+
+	abbr {
+		font-variant-caps: all-small-caps;
+		text-decoration: none;
+
+		&[title] {
+			cursor: help;
+			text-decoration: underline dotted;
+		}
+	}
+
+	sup,
+	sub {
+		line-height: 0;
+	}
+
+	:disabled {
+		opacity: 0.8;
+		cursor: not-allowed;
+	}
+
+	:focus-visible {
+		outline-offset: 0.2rem;
+	}
+}
+
+
+}
+
+@layer base-styles{
+
+    body{
+        background-color: var(--Blue-950);
+        background-image: url('images/bg-desktop.png');
+        background-position: bottom center;
+        background-size: min(100%, 1440px) auto;
+        display: grid;
+        place-content: center;
+        color: var(--clr-accent);
+    }
+
+    .data-component-container{
+        width: 100%;
+        max-width: 1440px;
+        margin-top: -200px;
+    }
+
+    .brand-files{
+        background-color: var(--Blue-850);
+        padding: 40px;
+        border-radius: 10px 100px 10px 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 2rem;
+        height: 201px;
+        width: min(100%, 350px);
+    }
+
+    .actions-list{
+        display: flex;
+        flex-direction: row;
+        gap: 1rem;
+        align-items: center;
+        justify-content: center;
+        list-style-type: none;
+    }
+
+    .button{
+        height: 48px;
+        width: 48px;
+        display: grid;
+        background-color: var(--Blue-950);
+        border: none;
+        border-radius: 10px;
+    }
+
+    .button img{
+        place-self: center;
+    }
+
+    .document{
+        
+    }
+}
+
+.storage-container{
+    background-color: var(--Blue-850);
+    width: 540px;
+    height: 154px;
+    align-self: flex-end;
+    padding: 2rem;
+    border-radius: 10px;
+    z-index: -1;
+    display: flex;
+    flex-direction:  column;
+    gap: 1rem;
+}
+
+.data-component-container{
+    display: flex;
+    flex-direction:  row;
+    gap: 1.5rem;
+}
+
+.storage-bar{
+    width: 100%;
+    background-color: var(--Blue-950);
+    height: 1rem;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    padding: .33rem .125rem;
+
+}
+
+.storage-bar-fill{
+    width: 78%;
+    height: .85rem;
+    border-radius: 1rem;
+    position: relative;
+    display: flex;
+    background: linear-gradient(to right, hsl(6, 100%, 80%), hsl(335, 100%, 65%));
+
+
+}   
+
+.storage-bar-fill::after{
+    content: " ";
+    background-color: white;
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    border-radius: 50%;
+    left: 97%;
+    align-self: center;
+}
+
+.storage-size{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    font-weight: 800;
+    color: var(--clr-Blue-200);
+    font-size: 12px;
+    font-weight: 800;
+    font-family: 'Raleway', sans-serif;
+}
+
+.current-storage{
+    font-size: 14px;
+    line-height: 115%;
+    font-weight: 400;
+    color: var(--clr-Blue-200);
+    font-family: 'Raleway', sans-serif;    
+}
+
+.bold{
+    font-weight: 700;
+
+}
+
+footer{
+    position: fixed;
+    bottom: 1rem;
+    color: white;
+    margin: 0 auto;
+    width: 100%;
+
+    
+}
+
+footer  a{
+    color: var(--clr-accent);
+    text-decoration: none;
+   
+}
+
+.space-left{
+    background-color: white;
+    color: var(--clr-Blue-200);
+    height: 72px;
+    display: flex;
+    width: 180px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 999;
+    top: -170px;
+    right: -300px;
+    border-radius: 10px 10px 0 10px;
+
+
+}
+
+.space-left::after{
+     content: "";
+   position: absolute;
+   top: 80%;
+   left: 83.19%;
+   border-top: 22px solid transparent;
+   border-top-color: white; 
+   border-left: 22px solid transparent;
+   border-right: 22px solid transparent;
+   transform: rotate(230deg); 
+   z-index: 2;
+}
+
+.space left p{
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.space-left span{
+    font-size: 40px;
+    font-weight: 700;
+    color: black;
+}
+
+@media (max-width: 914px){
+
+    .data-component-container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .space-left{
+        top: 0px;
+        left: 150px;
+        right: 50%;
+        border-radius: 10px;
+
+    }
+
+    .storage-container{
+        max-width: 540px;
+        
+    }
+
+    .space-left::after{
+        display: none;
+    }
+    
+}
+
+@media (max-width: 540px) {
+    
+    .body{
+        background-image: url("images/bg-mobile.png");
+        background-size: contain;
+        background-position: center;
+        
+    }
+
+    .data-component-container{
+        max-width: 100%;
+    }
+
+    .brand-files{
+        max-width: 100%;
+    }
+
+    .storage-container{
+        width: 100%;
+    }
+
+    .space-left{
+        justify-self: center;
+        align-items: center;
+        top: 0;
+        bottom: 0;
+        left: 50px;
+        right:0;
+    }
+}

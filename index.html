@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | Fylo data storage component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+  </style>
+</head>
+<body>
+
+  <div class="data-component-container">
+    <div class="brand-files">
+      <img src="images/logo.svg" alt="Fylo" class="brand">
+      
+      <ul class="actions-list">
+        <li class="action-item">
+          <button type="button" class="button" aria-label="Document">
+            <img src="images/icon-document.svg" class="document" alt="icon-document">
+          </button>
+        </li>
+        <li class="action-item">
+          <button  type="button" class="button" aria-label="Folder">
+            <img src="images/icon-folder.svg" alt="icon-folder" >
+          </button>
+        </li>
+        <li class="action-item">
+          <button type="button" class="button" aria-label="Upload">
+            <img src="images/icon-upload.svg" alt="icon-upload">
+          </button>
+        </li>
+      </ul>
+    </div>
+
+    <div class="storage-container">
+      <p class="current-storage">
+        You've used <span class="bold">
+          815GB
+        </span> 
+        of your storage
+      </p>
+      <div class="storage-bar">
+        <div class="storage-bar-fill">
+
+        </div>
+      </div>
+      <div class="storage-size">
+        <span class="bold min-size">
+          0 GB
+        </span>
+        <span class="bold max-size">
+          1000 GB
+        </span>
+      </div>
+      <div class="space-left">
+        <p><span>
+          185
+        </span>GB LEFT</p>
+      </div>
+    </div>
+
+  </div>
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer>
+</body>
+</html>
